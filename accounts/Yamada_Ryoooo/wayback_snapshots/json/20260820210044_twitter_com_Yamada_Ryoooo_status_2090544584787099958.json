@@ -1,0 +1,405 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Biology",
+          "id": "847896837532995585",
+          "name": "Biology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Biotech and biomedical",
+          "id": "847529984717537280",
+          "name": "Biotech and biomedical"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Biology",
+          "id": "847896837532995585",
+          "name": "Biology"
+        }
+      }
+    ],
+    "conversation_id": "2089385206251999723",
+    "created_at": "2026-08-20T21:00:44.000Z",
+    "display_text_range": [
+      26,
+      180
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-20T22:00:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2090544584787099958"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "756940395397910528",
+          "start": 0,
+          "username": "0bserver"
+        },
+        {
+          "end": 25,
+          "id": "1885583326565851137",
+          "start": 10,
+          "username": "support_huihui"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2090544584787099958",
+    "in_reply_to_user_id": "756940395397910528",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2090516053503942845",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0bserver @support_huihui Thank you for your Qwen3.8 27B RVN uncensored. This model performs extremely well in model thinking, and it has the highest score in the biomedical field!"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Biology",
+              "id": "847896837532995585",
+              "name": "Biology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Biotech and biomedical",
+              "id": "847529984717537280",
+              "name": "Biotech and biomedical"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Biology",
+              "id": "847896837532995585",
+              "name": "Biology"
+            }
+          }
+        ],
+        "conversation_id": "2089385206251999723",
+        "created_at": "2026-08-20T21:00:44.000Z",
+        "display_text_range": [
+          26,
+          180
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-20T22:00:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2090544584787099958"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "756940395397910528",
+              "start": 0,
+              "username": "0bserver"
+            },
+            {
+              "end": 25,
+              "id": "1885583326565851137",
+              "start": 10,
+              "username": "support_huihui"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2090544584787099958",
+        "in_reply_to_user_id": "756940395397910528",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2090516053503942845",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0bserver @support_huihui Thank you for your Qwen3.8 27B RVN uncensored. This model performs extremely well in model thinking, and it has the highest score in the biomedical field!"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "756940395397910528",
+        "conversation_id": "2089385206251999723",
+        "created_at": "2026-08-20T19:07:21.000Z",
+        "display_text_range": [
+          31,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-20T20:07:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2090516053503942845"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1768487038645678080",
+              "start": 0,
+              "username": "Yamada_Ryoooo"
+            },
+            {
+              "end": 30,
+              "id": "1885583326565851137",
+              "start": 15,
+              "username": "support_huihui"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2090516053503942845",
+        "in_reply_to_user_id": "1768487038645678080",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2089385206251999723",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yamada_Ryoooo @support_huihui Thx. I'm glad I made it to the list as a solo dev :)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2090544584787099958",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6716,
+          "following_count": 965,
+          "like_count": 17681,
+          "listed_count": 25,
+          "media_count": 1835,
+          "tweet_count": 10126
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-23T19:53:48.000Z",
+        "description": "Blockchain & AI degen.\nBuilding the future.\nEx-@arkham",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 47,
+                "username": "arkham"
+              }
+            ]
+          }
+        },
+        "id": "756940395397910528",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2090520447670464984",
+        "name": "Observer",
+        "pinned_tweet_id": "2089116289381884388",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/756940395397910528/1772019835",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1507080079511277574/GZ145067_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31005,
+          "following_count": 1851,
+          "like_count": 12604,
+          "listed_count": 69,
+          "media_count": 477,
+          "tweet_count": 3553
+        },
+        "url": "",
+        "username": "0bserver",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-01T06:58:11.000Z",
+        "description": "https://t.co/zI71a4QB1W\nhttps://t.co/QFKNuHms1N\nsupport@huihui.ai\nDonation: Support our work on Ko-fi (https://t.co/gAtHKPSCHH)!",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "huggingface.co/huihui-ai",
+                "end": 23,
+                "expanded_url": "https://huggingface.co/huihui-ai",
+                "start": 0,
+                "url": "https://t.co/zI71a4QB1W"
+              },
+              {
+                "display_url": "ollama.com/huihui_ai",
+                "end": 47,
+                "expanded_url": "https://ollama.com/huihui_ai",
+                "start": 24,
+                "url": "https://t.co/QFKNuHms1N"
+              },
+              {
+                "display_url": "ko-fi.com/huihuiai",
+                "end": 126,
+                "expanded_url": "https://ko-fi.com/huihuiai",
+                "start": 103,
+                "url": "https://t.co/gAtHKPSCHH"
+              }
+            ]
+          }
+        },
+        "id": "1885583326565851137",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2090493252986360301",
+        "name": "huihui.ai",
+        "pinned_tweet_id": "2027376827711488100",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052437985355079680/tmBe3Zfg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10198,
+          "following_count": 29,
+          "like_count": 171,
+          "listed_count": 95,
+          "media_count": 275,
+          "tweet_count": 1524
+        },
+        "url": "",
+        "username": "support_huihui",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

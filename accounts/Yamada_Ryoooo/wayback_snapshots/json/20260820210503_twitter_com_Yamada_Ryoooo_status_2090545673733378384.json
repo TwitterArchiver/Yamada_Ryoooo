@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1838998617064878080",
+          "name": "developers"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2089731543006613504",
+          "name": "test (us,en)"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2089732538029793280",
+          "name": "test (other,en)"
+        }
+      }
+    ],
+    "conversation_id": "2089385206251999723",
+    "created_at": "2026-08-20T21:05:03.000Z",
+    "display_text_range": [
+      17,
+      284
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-20T22:05:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2090545673733378384"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "56006236",
+          "start": 0,
+          "username": "SpaceTimeViking"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2090545673733378384",
+    "in_reply_to_user_id": "56006236",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2090035905687912714",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SpaceTimeViking Yes, this is a quantization done by a third-party developer, so the performance might not be great. Unfortunately I don’t have any Blackwell architecture hardware, so I can’t test nvfp4 or fp8 quantized models. Looking forward to the performance of your next models 😊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089731543006613504",
+              "name": "test (us,en)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089732538029793280",
+              "name": "test (other,en)"
+            }
+          }
+        ],
+        "conversation_id": "2089385206251999723",
+        "created_at": "2026-08-20T21:05:03.000Z",
+        "display_text_range": [
+          17,
+          284
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-20T22:05:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2090545673733378384"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "56006236",
+              "start": 0,
+              "username": "SpaceTimeViking"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2090545673733378384",
+        "in_reply_to_user_id": "56006236",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2090035905687912714",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SpaceTimeViking Yes, this is a quantization done by a third-party developer, so the performance might not be great. Unfortunately I don’t have any Blackwell architecture hardware, so I can’t test nvfp4 or fp8 quantized models. Looking forward to the performance of your next models 😊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "56006236",
+        "conversation_id": "2089385206251999723",
+        "created_at": "2026-08-19T11:19:25.000Z",
+        "display_text_range": [
+          15,
+          293
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-19T12:19:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2090035905687912714"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1768487038645678080",
+              "start": 0,
+              "username": "Yamada_Ryoooo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2090035905687912714",
+        "in_reply_to_user_id": "1768487038645678080",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "Interesting, I can't speak to the gguf models since I didn't quantize those. I think there also might need to be a chat template reintegration on them. \n\nI found a lot of things marked as refusals are indeed not refusals because they would only warn and then comply. I'm working on a new revision that addresses issues seen in all of the models at longer context xHigh that have caused occasional thought loops. \n\nI've been using an unrelease NVFP4 quantized version that has not looped on xHigh for the past 24 hours of continuous use so might have resolved by fixing some fine tuning to the run recipe. \n\nI'm working on model post training and repair to refine it that much more, stay posted."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 81,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2089389437080011134",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yamada_Ryoooo Interesting, I can't speak to the gguf models since I didn't quantize those. I think there also might need to be a chat template reintegration on them. \n\nI found a lot of things marked as refusals are indeed not refusals because they would only warn and then comply. I'm working"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2090545673733378384",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6716,
+          "following_count": 965,
+          "like_count": 17682,
+          "listed_count": 25,
+          "media_count": 1835,
+          "tweet_count": 10127
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-07-12T03:25:22.000Z",
+        "description": "𝙼𝚊𝚔𝚒𝚗𝚐 𝚛𝚒𝚙𝚙𝚕𝚎𝚜 𝚏𝚛𝚘𝚖 𝚖𝚢 𝚙𝚕𝚊𝚌𝚎 𝚠𝚒𝚝𝚑𝚒𝚗 𝚂𝚙𝚊𝚌𝚎-𝚃𝚒𝚖𝚎\n\nhttps://t.co/BjeBCRVHcI\n\nhttps://t.co/SuEfJVnn2P",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/AEON-7",
+                "end": 71,
+                "expanded_url": "https://github.com/AEON-7",
+                "start": 48,
+                "url": "https://t.co/BjeBCRVHcI"
+              },
+              {
+                "display_url": "huggingface.co/AEON-7",
+                "end": 96,
+                "expanded_url": "https://huggingface.co/AEON-7",
+                "start": 73,
+                "url": "https://t.co/SuEfJVnn2P"
+              }
+            ]
+          }
+        },
+        "id": "56006236",
+        "is_identity_verified": true,
+        "location": "Earth",
+        "most_recent_tweet_id": "2090525458999705605",
+        "name": "ÆON FORGE ✨",
+        "pinned_tweet_id": "1748226539483722090",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/56006236/1682428933",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1896785330751086592/GqeKOM4D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4947,
+          "following_count": 2435,
+          "like_count": 30058,
+          "listed_count": 60,
+          "media_count": 1112,
+          "tweet_count": 6725
+        },
+        "url": "",
+        "username": "SpaceTimeViking",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

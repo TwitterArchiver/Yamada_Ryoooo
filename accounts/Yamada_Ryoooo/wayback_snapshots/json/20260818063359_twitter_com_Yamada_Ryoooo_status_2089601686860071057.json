@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "conversation_id": "2089601686860071057",
+    "created_at": "2026-08-18T06:33:59.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-18T07:33:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2089601686860071057"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1885583326565851137",
+          "start": 3,
+          "username": "support_huihui"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/mPS",
+          "end": 139,
+          "start": 123,
+          "url": "https://t.co/mPS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2089601686860071057",
+    "lang": "ca",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2089557196761895244",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @support_huihui: Various ablation comparisons are here — huihui-ai/Huihui-Qwen3.8-27B-abliterated performs quite well.\n\nhttps://t.co/mPS…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 168,
+        "media_key": "3_2089556898391724032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HP-Y7ZqbEAAPXxb.png",
+        "width": 849
+      },
+      {
+        "height": 176,
+        "media_key": "3_2089557186313850880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HP-ZMKQaEAAgQei.png",
+        "width": 537
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "conversation_id": "2089601686860071057",
+        "created_at": "2026-08-18T06:33:59.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-18T07:33:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2089601686860071057"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1885583326565851137",
+              "start": 3,
+              "username": "support_huihui"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/mPS",
+              "end": 139,
+              "start": 123,
+              "url": "https://t.co/mPS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089601686860071057",
+        "lang": "ca",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2089557196761895244",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @support_huihui: Various ablation comparisons are here — huihui-ai/Huihui-Qwen3.8-27B-abliterated performs quite well.\n\nhttps://t.co/mPS…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2089556898391724032",
+            "3_2089557186313850880"
+          ]
+        },
+        "author_id": "1885583326565851137",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2089557196761895244",
+        "created_at": "2026-08-18T03:37:12.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-18T04:33:58.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2089556382249107878",
+          "2089557196761895244"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+              "display_url": "huggingface.co/collections/hu…",
+              "end": 126,
+              "expanded_url": "https://huggingface.co/collections/huihui-ai/qwen38-abliterated",
+              "images": [
+                {
+                  "height": 648,
+                  "url": "https://pbs.twimg.com/news_img/2089556391187140608/aS3u2cIQ?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2089556391187140608/aS3u2cIQ?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 103,
+              "status": 200,
+              "title": "Qwen3.8-abliterated - a huihui-ai Collection",
+              "unwound_url": "https://huggingface.co/collections/huihui-ai/qwen38-abliterated",
+              "url": "https://t.co/mPSkwD5Atg"
+            },
+            {
+              "display_url": "pic.x.com/vUsTu8k9ai",
+              "end": 150,
+              "expanded_url": "https://x.com/support_huihui/status/2089557196761895244/photo/1",
+              "media_key": "3_2089556898391724032",
+              "start": 127,
+              "url": "https://t.co/vUsTu8k9ai"
+            },
+            {
+              "display_url": "pic.x.com/vUsTu8k9ai",
+              "end": 150,
+              "expanded_url": "https://x.com/support_huihui/status/2089557196761895244/photo/1",
+              "media_key": "3_2089557186313850880",
+              "start": 127,
+              "url": "https://t.co/vUsTu8k9ai"
+            },
+            {
+              "display_url": "x.com/Yamada_Ryoooo/…",
+              "end": 174,
+              "expanded_url": "https://twitter.com/Yamada_Ryoooo/status/2089385206251999723",
+              "start": 151,
+              "url": "https://t.co/QHuD1FIELD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089557196761895244",
+        "lang": "ca",
+        "media_metadata": [
+          {
+            "media_key": "3_2089556898391724032"
+          },
+          {
+            "media_key": "3_2089557186313850880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 4080,
+          "like_count": 40,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2089385206251999723",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Various ablation comparisons are here — huihui-ai/Huihui-Qwen3.8-27B-abliterated performs quite well.\n\nhttps://t.co/mPSkwD5Atg https://t.co/vUsTu8k9ai https://t.co/QHuD1FIELD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2089601686860071057",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6452,
+          "following_count": 964,
+          "like_count": 17677,
+          "listed_count": 22,
+          "media_count": 1834,
+          "tweet_count": 10119
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-01T06:58:11.000Z",
+        "description": "https://t.co/zI71a4QB1W\nhttps://t.co/QFKNuHms1N\nsupport@huihui.ai\nDonation: Support our work on Ko-fi (https://t.co/gAtHKPSCHH)!",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "huggingface.co/huihui-ai",
+                "end": 23,
+                "expanded_url": "https://huggingface.co/huihui-ai",
+                "start": 0,
+                "url": "https://t.co/zI71a4QB1W"
+              },
+              {
+                "display_url": "ollama.com/huihui_ai",
+                "end": 47,
+                "expanded_url": "https://ollama.com/huihui_ai",
+                "start": 24,
+                "url": "https://t.co/QFKNuHms1N"
+              },
+              {
+                "display_url": "ko-fi.com/huihuiai",
+                "end": 126,
+                "expanded_url": "https://ko-fi.com/huihuiai",
+                "start": 103,
+                "url": "https://t.co/gAtHKPSCHH"
+              }
+            ]
+          }
+        },
+        "id": "1885583326565851137",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2089557196761895244",
+        "name": "huihui.ai",
+        "pinned_tweet_id": "2027376827711488100",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052437985355079680/tmBe3Zfg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9728,
+          "following_count": 29,
+          "like_count": 163,
+          "listed_count": 93,
+          "media_count": 270,
+          "tweet_count": 1514
+        },
+        "url": "",
+        "username": "support_huihui",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

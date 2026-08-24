@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "conversation_id": "2084166373165670710",
+    "created_at": "2026-08-03T06:35:59.000Z",
+    "edit_controls": {
+      "editable_until": "2026-08-03T07:35:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2084166373165670710"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/alibaba_qwen/s…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/alibaba_qwen/status/2084100707423289643",
+          "start": 6,
+          "url": "https://t.co/aQI1CbAtYV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2084166373165670710",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2084100707423289643",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "千圣🙌😭😭 https://t.co/aQI1CbAtYV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3014,
+        "media_key": "3_2084099102204461056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HOw1F2ebgAAkpJJ.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "conversation_id": "2084166373165670710",
+        "created_at": "2026-08-03T06:35:59.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-03T07:35:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2084166373165670710"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/alibaba_qwen/s…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/alibaba_qwen/status/2084100707423289643",
+              "start": 6,
+              "url": "https://t.co/aQI1CbAtYV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2084166373165670710",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2084100707423289643",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "千圣🙌😭😭 https://t.co/aQI1CbAtYV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2084099102204461056"
+          ]
+        },
+        "author_id": "1753339277386342400",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2084100707423289643",
+        "created_at": "2026-08-03T02:15:04.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-03T03:15:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2084100707423289643"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e3YFj2hqcT",
+              "end": 299,
+              "expanded_url": "https://x.com/Alibaba_Qwen/status/2084100707423289643/photo/1",
+              "media_key": "3_2084099102204461056",
+              "start": 276,
+              "url": "https://t.co/e3YFj2hqcT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2084100707423289643",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "github.com/qwen-code-dev-…",
+                "end": 417,
+                "expanded_url": "https://github.com/qwen-code-dev-bot/oh-my-cli",
+                "start": 394,
+                "url": "https://t.co/iVHZWQoeSo"
+              },
+              {
+                "display_url": "qwen.ai/blog?id=qwen3.8",
+                "end": 985,
+                "expanded_url": "https://qwen.ai/blog?id=qwen3.8",
+                "start": 962,
+                "url": "https://t.co/iwjmQxLBof"
+              },
+              {
+                "display_url": "chat.qwen.ai/?models=qwen3.…",
+                "end": 1024,
+                "expanded_url": "https://chat.qwen.ai/?models=qwen3.8-max",
+                "start": 1001,
+                "url": "https://t.co/4V2pFvDovG"
+              },
+              {
+                "display_url": "qwencloud.com/models/qwen3.8…",
+                "end": 1055,
+                "expanded_url": "https://www.qwencloud.com/models/qwen3.8-max",
+                "start": 1032,
+                "url": "https://t.co/gAGqaLQGbN"
+              }
+            ]
+          },
+          "text": "📢Meet Qwen3.8-Max — our most capable model to date. \n\nNext week, the open weights of Qwen3.8-Max will be released, and Qwen3.8-27B is also going open-weights to meet you all!🎉\n\nQwen3.8-Max, a new bar for coding and cowork at 2.4T parameters:\n\n- Autonomous coding: 10+ days of self-evolving development, from empty folder to production without hand-holding, complete project trace in the GitHub：https://t.co/iVHZWQoeSo\n- Real work, real results: Production-quality deliverables across hundreds of professions.\n- Long-horizon mastery: System-level autonomous planning with closed-loop adaptive learning, driving 500+ turns of chip design optimization and 365 days of e-commerce strategy.\n- Native multimodal intelligence: Vision isn't just input — it's a continuous feedback loop for planning, execution, and self-correction.\n\n💰Pricing:\nInput: $2.0 / M tokens\nOutput: $6.0 / M tokens\nImplicit Caching: $0.25 / M tokens\n\nStart building with Qwen3.8-Max! 🚀\n\n📖 Blog: https://t.co/iwjmQxLBof\n✅ Qwen Studio: https://t.co/4V2pFvDovG\n⚡ API: https://t.co/gAGqaLQGbN"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2223,
+          "impression_count": 1532928,
+          "like_count": 10973,
+          "quote_count": 1049,
+          "reply_count": 643,
+          "retweet_count": 1440
+        },
+        "reply_settings": "everyone",
+        "text": "📢Meet Qwen3.8-Max — our most capable model to date. \n\nNext week, the open weights of Qwen3.8-Max will be released, and Qwen3.8-27B is also going open-weights to meet you all!🎉\n\nQwen3.8-Max, a new bar for coding and cowork at 2.4T parameters:\n\n- Autonomous coding: 10+ days of https://t.co/e3YFj2hqcT"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "location": "東京 世田谷区 下北沢",
+        "name": "山田リョウ⛩️",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6468,
+          "following_count": 964,
+          "like_count": 17772,
+          "listed_count": 22,
+          "media_count": 1828,
+          "tweet_count": 10072
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": true
+      },
+      {
+        "created_at": "2024-02-02T08:47:32.000Z",
+        "description": "Open foundation models for AGI.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "qwen.ai",
+                "end": 23,
+                "expanded_url": "https://qwen.ai/",
+                "start": 0,
+                "url": "https://t.co/f8hrbNCQR4"
+              }
+            ]
+          }
+        },
+        "id": "1753339277386342400",
+        "name": "Qwen",
+        "pinned_tweet_id": "2084100707423289643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 245795,
+          "following_count": 3,
+          "like_count": 409,
+          "listed_count": 2660,
+          "media_count": 507,
+          "tweet_count": 944
+        },
+        "url": "https://t.co/f8hrbNCQR4",
+        "username": "Alibaba_Qwen",
+        "verified": true
+      }
+    ]
+  }
+}

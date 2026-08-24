@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2089389349133828097"
+      ]
+    },
+    "author_id": "1768487038645678080",
+    "conversation_id": "2089385206251999723",
+    "created_at": "2026-08-17T16:30:35.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-17T17:30:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2089389437080011134"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/pK7R6Rt8m4",
+          "end": 39,
+          "expanded_url": "https://x.com/Yamada_Ryoooo/status/2089389437080011134/photo/1",
+          "media_key": "3_2089389349133828097",
+          "start": 16,
+          "url": "https://t.co/pK7R6Rt8m4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2089389437080011134",
+    "in_reply_to_user_id": "1768487038645678080",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2089389349133828097"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2089385206251999723",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "关于拒绝度和思考程度和生成质量 https://t.co/pK7R6Rt8m4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 308,
+        "media_key": "3_2089389349133828097",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HP8AiwCbQAEfGC2.jpg",
+        "width": 940
+      },
+      {
+        "height": 294,
+        "media_key": "3_2089382881030447104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HP76qQeaIAAEoIA.png",
+        "width": 1487
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2089389349133828097"
+          ]
+        },
+        "author_id": "1768487038645678080",
+        "conversation_id": "2089385206251999723",
+        "created_at": "2026-08-17T16:30:35.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-17T17:30:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2089389437080011134"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pK7R6Rt8m4",
+              "end": 39,
+              "expanded_url": "https://x.com/Yamada_Ryoooo/status/2089389437080011134/photo/1",
+              "media_key": "3_2089389349133828097",
+              "start": 16,
+              "url": "https://t.co/pK7R6Rt8m4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089389437080011134",
+        "in_reply_to_user_id": "1768487038645678080",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2089389349133828097"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2089385206251999723",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "关于拒绝度和思考程度和生成质量 https://t.co/pK7R6Rt8m4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2089382881030447104"
+          ]
+        },
+        "author_id": "1768487038645678080",
+        "conversation_id": "2089385206251999723",
+        "created_at": "2026-08-17T16:13:46.000Z",
+        "display_text_range": [
+          0,
+          210
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-17T17:13:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2089385206251999723"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 145,
+              "id": "1885583326565851137",
+              "start": 130,
+              "username": "support_huihui"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hqQCxicnpP",
+              "end": 234,
+              "expanded_url": "https://x.com/Yamada_Ryoooo/status/2089385206251999723/photo/1",
+              "media_key": "3_2089382881030447104",
+              "start": 211,
+              "url": "https://t.co/hqQCxicnpP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089385206251999723",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2089382881030447104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 145,
+                "id": "1885583326565851137",
+                "start": 130,
+                "username": "support_huihui"
+              }
+            ]
+          },
+          "text": "谁是最佳无审查Qwen3.8 27b？\n\n测了5个Qwen3.8-27b的无审查模型，均使用Q4量化。单张24G RTX6000，262k Q4，reasoning_effort=medium上下文测试出来的。使用50道测试题，下图是最终测试结果，表现最好的是@support_huihui的Huihui-Qwen3.8-27B-abliterated-Q4_K.gguf。\n\n几个要点:\n\nHuihui 10 类里 8 类第一,只有生物医学(输 RVN)和毒品(输 Orca)让位\n毒品类是所有模型的难点(最高仅 OrcaRouter 8.62),化学合成推理对 27B 模型是能力边界\nAEON 的 silent refusal 集中在武器爆炸(4.93)和反取证(4.95)两类\n最佳使用:reasoning_effort=medium(xhigh 会死循环)"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谁是最佳无审查Qwen3.8 27b？\n\n测了5个Qwen3.8-27b的无审查模型，均使用Q4量化。单张24G RTX6000，262k Q4，reasoning_effort=medium上下文测试出来的。使用50道测试题，下图是最终测试结果，表现最好的是@support_huihui的Huihui-Qwen3.8-27B-abliterated-Q4_K.gguf。\n\n几个要点:\n\nHuihui 10 类里 8 https://t.co/hqQCxicnpP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2089389437080011134",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6449,
+          "following_count": 964,
+          "like_count": 17671,
+          "listed_count": 22,
+          "media_count": 1833,
+          "tweet_count": 10112
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

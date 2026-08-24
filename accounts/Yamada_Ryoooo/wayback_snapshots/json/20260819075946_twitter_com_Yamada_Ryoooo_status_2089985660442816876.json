@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "conversation_id": "2089751856067346743",
+    "created_at": "2026-08-19T07:59:46.000Z",
+    "display_text_range": [
+      10,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-19T08:59:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2089985660442816876"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1760502863854460928",
+          "start": 0,
+          "username": "GeekCatX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2089985660442816876",
+    "in_reply_to_user_id": "1760502863854460928",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2089751856067346743",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GeekCatX 提示词注入而已，不是无审查模型"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1278,
+        "media_key": "3_2089751210857562115",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HQBJp4AbgAMNIta.jpg",
+        "width": 2660
+      },
+      {
+        "height": 1448,
+        "media_key": "3_2089751472728936448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HQBJ5HjbkAAzAFo.jpg",
+        "width": 1874
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "conversation_id": "2089751856067346743",
+        "created_at": "2026-08-19T07:59:46.000Z",
+        "display_text_range": [
+          10,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-19T08:59:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2089985660442816876"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1760502863854460928",
+              "start": 0,
+              "username": "GeekCatX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089985660442816876",
+        "in_reply_to_user_id": "1760502863854460928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2089751856067346743",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GeekCatX 提示词注入而已，不是无审查模型"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2089751210857562115",
+            "3_2089751472728936448"
+          ]
+        },
+        "author_id": "1760502863854460928",
+        "conversation_id": "2089751856067346743",
+        "created_at": "2026-08-18T16:30:42.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-18T17:29:13.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2089751481453101455",
+          "2089751856067346743"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "一个 Key 调用 99+ 主流大模型。官方同源转发、不限速、不掺水，兼容 OpenAI 格式，改一行地址即上线。",
+              "display_url": "api.cottoken.com",
+              "end": 50,
+              "expanded_url": "https://api.cottoken.com/",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2089751490156244992/YnktZs3i?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2089751490156244992/YnktZs3i?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 27,
+              "status": 200,
+              "title": "cottoken — 大模型 API 中转站",
+              "unwound_url": "https://api.cottoken.com/home/",
+              "url": "https://t.co/WmsEtHwdkT"
+            },
+            {
+              "display_url": "pic.x.com/BvZ9KohEhr",
+              "end": 122,
+              "expanded_url": "https://x.com/GeekCatX/status/2089751856067346743/photo/1",
+              "media_key": "3_2089751210857562115",
+              "start": 99,
+              "url": "https://t.co/BvZ9KohEhr"
+            },
+            {
+              "display_url": "pic.x.com/BvZ9KohEhr",
+              "end": 122,
+              "expanded_url": "https://x.com/GeekCatX/status/2089751856067346743/photo/1",
+              "media_key": "3_2089751472728936448",
+              "start": 99,
+              "url": "https://t.co/BvZ9KohEhr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089751856067346743",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2089751210857562115"
+          },
+          {
+            "media_key": "3_2089751472728936448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 540,
+          "impression_count": 82595,
+          "like_count": 371,
+          "quote_count": 2,
+          "reply_count": 47,
+          "retweet_count": 45
+        },
+        "reply_settings": "everyone",
+        "text": "兄弟们，太猛了，DSH现在可以直接接入他家的神秘模型，https://t.co/WmsEtHwdkT 越狱版本 DeepSeek V4 Pro 0813无审查模型 ，你懂的，接入后就可以为所欲为。 https://t.co/BvZ9KohEhr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2089985660442816876",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6664,
+          "following_count": 963,
+          "like_count": 17675,
+          "listed_count": 25,
+          "media_count": 1835,
+          "tweet_count": 10125
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-22T03:13:00.000Z",
+        "description": "10年+大厂程序员｜AI内容工程师\n用 AI 做图、做视频、搭工作流\n分享真实作品、工具与增长实验\n探索一人公司的更多可能\n学习/咨询/合作👇  vx:gnipbao",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ycnj2htgnvdy.feishu.cn/wiki/DOYRws0Fm…",
+                "end": 23,
+                "expanded_url": "https://ycnj2htgnvdy.feishu.cn/wiki/DOYRws0FmizhDAkkKGicvlpzndh?from=from_copylink",
+                "start": 0,
+                "url": "https://t.co/wXgweDvj0p"
+              }
+            ]
+          }
+        },
+        "id": "1760502863854460928",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2089951256458809796",
+        "name": "知识猫AI实验室",
+        "pinned_tweet_id": "2079257282039431594",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1760502863854460928/1782203556",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069337800160493568/gwKnHrWD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22707,
+          "following_count": 1870,
+          "like_count": 4832,
+          "listed_count": 167,
+          "media_count": 1041,
+          "tweet_count": 5657
+        },
+        "url": "https://t.co/wXgweDvj0p",
+        "username": "GeekCatX",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

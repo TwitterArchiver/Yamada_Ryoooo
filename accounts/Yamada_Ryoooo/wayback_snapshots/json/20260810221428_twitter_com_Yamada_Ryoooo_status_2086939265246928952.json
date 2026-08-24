@@ -1,0 +1,542 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2086939253821542400",
+        "3_2086939253871984641"
+      ]
+    },
+    "author_id": "1768487038645678080",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1303989823011606528",
+          "name": "Tech events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10044903039",
+          "name": "Apple - iOS"
+        }
+      }
+    ],
+    "conversation_id": "2086939265246928952",
+    "created_at": "2026-08-10T22:14:28.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-10T23:14:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2086939265246928952"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/HU8euaLorL",
+          "end": 63,
+          "expanded_url": "https://x.com/Yamada_Ryoooo/status/2086939265246928952/photo/1",
+          "media_key": "3_2086939253821542400",
+          "start": 40,
+          "url": "https://t.co/HU8euaLorL"
+        },
+        {
+          "display_url": "pic.x.com/HU8euaLorL",
+          "end": 63,
+          "expanded_url": "https://x.com/Yamada_Ryoooo/status/2086939265246928952/photo/1",
+          "media_key": "3_2086939253871984641",
+          "start": 40,
+          "url": "https://t.co/HU8euaLorL"
+        },
+        {
+          "display_url": "x.com/m1astra/status…",
+          "end": 87,
+          "expanded_url": "https://twitter.com/m1astra/status/2086898041882030353",
+          "start": 64,
+          "url": "https://t.co/FZvOjUwvgD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2086939265246928952",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2086939253821542400"
+      },
+      {
+        "media_key": "3_2086939253871984641"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2086898041882030353",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "ios的剪贴板可以看到隐水印，我应该是全球首发吧？（图为复制了我发出去的你好） https://t.co/HU8euaLorL https://t.co/FZvOjUwvgD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2347,
+        "media_key": "3_2086939253821542400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPZMMbvaEAAon-G.jpg",
+        "width": 1179
+      },
+      {
+        "height": 2353,
+        "media_key": "3_2086939253871984641",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPZMMb7bwAEFGwN.jpg",
+        "width": 1179
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2086897505480900608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPYmOXDWgAAFpIw.jpg",
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2086939253821542400",
+            "3_2086939253871984641"
+          ]
+        },
+        "author_id": "1768487038645678080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10044903039",
+              "name": "Apple - iOS"
+            }
+          }
+        ],
+        "conversation_id": "2086939265246928952",
+        "created_at": "2026-08-10T22:14:28.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-10T23:14:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2086939265246928952"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HU8euaLorL",
+              "end": 63,
+              "expanded_url": "https://x.com/Yamada_Ryoooo/status/2086939265246928952/photo/1",
+              "media_key": "3_2086939253821542400",
+              "start": 40,
+              "url": "https://t.co/HU8euaLorL"
+            },
+            {
+              "display_url": "pic.x.com/HU8euaLorL",
+              "end": 63,
+              "expanded_url": "https://x.com/Yamada_Ryoooo/status/2086939265246928952/photo/1",
+              "media_key": "3_2086939253871984641",
+              "start": 40,
+              "url": "https://t.co/HU8euaLorL"
+            },
+            {
+              "display_url": "x.com/m1astra/status…",
+              "end": 87,
+              "expanded_url": "https://twitter.com/m1astra/status/2086898041882030353",
+              "start": 64,
+              "url": "https://t.co/FZvOjUwvgD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2086939265246928952",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2086939253821542400"
+          },
+          {
+            "media_key": "3_2086939253871984641"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2086898041882030353",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "ios的剪贴板可以看到隐水印，我应该是全球首发吧？（图为复制了我发出去的你好） https://t.co/HU8euaLorL https://t.co/FZvOjUwvgD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2086897505480900608"
+          ]
+        },
+        "author_id": "1666267566178697220",
+        "conversation_id": "2086898041882030353",
+        "created_at": "2026-08-10T19:30:40.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-10T20:30:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2086898041882030353"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DRl5vIa8vG",
+              "end": 304,
+              "expanded_url": "https://x.com/M1Astra/status/2086898041882030353/photo/1",
+              "media_key": "3_2086897505480900608",
+              "start": 281,
+              "url": "https://t.co/DRl5vIa8vG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2086898041882030353",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2086897505480900608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Anthropic says new Claude models will embed invisible watermarks in all generated text, everywhere Claude is offered.\n\nThe watermark is part of the text, it isn't metadata: \"it will travel with the text when it's copied and pasted elsewhere, and may persist through some editing.\"\n\nThis starts with models launched on or after August 2, 2026, under an EU AI Act code Anthropic signed. Anthropic is still working on adding it to current models. The rollout is worldwide."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 827,
+          "impression_count": 536780,
+          "like_count": 1552,
+          "quote_count": 192,
+          "reply_count": 310,
+          "retweet_count": 90
+        },
+        "reply_settings": "everyone",
+        "text": "Anthropic says new Claude models will embed invisible watermarks in all generated text, everywhere Claude is offered.\n\nThe watermark is part of the text, it isn't metadata: \"it will travel with the text when it's copied and pasted elsewhere, and may persist through some editing.\" https://t.co/DRl5vIa8vG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2086939265246928952",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6470,
+          "following_count": 965,
+          "like_count": 17742,
+          "listed_count": 22,
+          "media_count": 1830,
+          "tweet_count": 10090
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-07T02:15:27.000Z",
+        "description": "accelerate forever | As seen in @Bloomberg",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 32,
+                "username": "Bloomberg"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/devmode",
+                "end": 23,
+                "expanded_url": "https://discord.gg/devmode",
+                "start": 0,
+                "url": "https://t.co/mDqVPG4meC"
+              }
+            ]
+          }
+        },
+        "id": "1666267566178697220",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2086906396444856392",
+        "name": "M1",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1666267566178697220/1785284467",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1923483967635795968/LKZbj2ff_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19293,
+          "following_count": 997,
+          "like_count": 215876,
+          "listed_count": 248,
+          "media_count": 608,
+          "tweet_count": 1339
+        },
+        "url": "https://t.co/mDqVPG4meC",
+        "username": "M1Astra",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

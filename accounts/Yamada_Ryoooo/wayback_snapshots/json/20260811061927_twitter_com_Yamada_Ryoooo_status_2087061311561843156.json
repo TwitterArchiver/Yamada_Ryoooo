@@ -1,0 +1,817 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "description": "読売テレビ・日本テレビ系で放送、同名の漫画が原作のアニメ",
+          "id": "10043651955",
+          "name": "僕のヒーローアカデミア"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "839543165002506240",
+          "name": "Anime"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1490376299675721729",
+          "name": "VRChat"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1207461450236563457",
+          "name": "My Hero Academia"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839543165002506240",
+          "name": "Anime"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1207461450236563457",
+          "name": "My Hero Academia"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1490376299675721729",
+          "name": "VRChat"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491179499764924416",
+          "name": "Superhero"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491899469046054924",
+          "name": "Virtual reality games"
+        }
+      }
+    ],
+    "conversation_id": "2087061311561843156",
+    "created_at": "2026-08-11T06:19:27.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-11T07:19:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2087061311561843156"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/vrchat_jp/stat…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/vrchat_jp/status/2086618538715054235",
+          "start": 10,
+          "url": "https://t.co/hnwKZj7H1g"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2087061311561843156",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2086618538715054235",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "VRChat也乳了 https://t.co/hnwKZj7H1g"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1495,
+        "media_key": "3_2085207407723196416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPAlFuRasAAIMos.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "読売テレビ・日本テレビ系で放送、同名の漫画が原作のアニメ",
+              "id": "10043651955",
+              "name": "僕のヒーローアカデミア"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1207461450236563457",
+              "name": "My Hero Academia"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1207461450236563457",
+              "name": "My Hero Academia"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491179499764924416",
+              "name": "Superhero"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899469046054924",
+              "name": "Virtual reality games"
+            }
+          }
+        ],
+        "conversation_id": "2087061311561843156",
+        "created_at": "2026-08-11T06:19:27.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-11T07:19:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2087061311561843156"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/vrchat_jp/stat…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/vrchat_jp/status/2086618538715054235",
+              "start": 10,
+              "url": "https://t.co/hnwKZj7H1g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2087061311561843156",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2086618538715054235",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "VRChat也乳了 https://t.co/hnwKZj7H1g"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2085207407723196416"
+          ]
+        },
+        "author_id": "1620567365569384451",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "読売テレビ・日本テレビ系で放送、同名の漫画が原作のアニメ",
+              "id": "10043651955",
+              "name": "僕のヒーローアカデミア"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1207461450236563457",
+              "name": "My Hero Academia"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1207461450236563457",
+              "name": "My Hero Academia"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491179499764924416",
+              "name": "Superhero"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899469046054924",
+              "name": "Virtual reality games"
+            }
+          }
+        ],
+        "conversation_id": "2086618538715054235",
+        "created_at": "2026-08-10T01:00:01.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-10T02:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2086618538715054235"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 68,
+              "start": 57,
+              "tag": "heroaca_VR"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3REu5SV9rw",
+              "end": 155,
+              "expanded_url": "https://x.com/VRChat_JP/status/2086618538715054235/photo/1",
+              "media_key": "3_2085207407723196416",
+              "start": 132,
+              "url": "https://t.co/3REu5SV9rw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2086618538715054235",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2085207407723196416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 68,
+                "start": 57,
+                "tag": "heroaca_VR"
+              },
+              {
+                "end": 387,
+                "start": 377,
+                "tag": "heroaca_a"
+              },
+              {
+                "end": 393,
+                "start": 388,
+                "tag": "ヒロアカ"
+              },
+              {
+                "end": 401,
+                "start": 394,
+                "tag": "VRChat"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "go.anique.jp/heroaca_vrc",
+                "end": 276,
+                "expanded_url": "https://go.anique.jp/heroaca_vrc",
+                "start": 253,
+                "url": "https://t.co/rALUFBqNyY"
+              }
+            ]
+          },
+          "text": "◤┈┈┈┈┈┈┈┈┈┈┈┈┈\nアニメ『僕のヒーローアカデミア』\nバーチャル展示「ヒーローたちの足跡」\n開催決定！ #heroaca_VR\n┈┈┈┈┈┈┈┈┈┈┈┈┈◢\n\n10周年を迎えたアニメ『僕のヒーローアカデミア』のバーチャル展示がVRChatにて開催決定！\n\n新規描き下ろしビジュアルを使用したグッズも販売予定！\n作品の世界に入り込み、あの名シーンを体感しよう✨\n\nワールド公開は8/28(金) 昼12時から！\n\n📅会期・描き下ろしグッズ販売期間\n2026/8/28(金)〜9/27(日)\n\n🌐詳細\nhttps://t.co/rALUFBqNyY\n\n💰️入場無料\n\n※iOS・Android・Windows対応\n※VRデバイスなしでもご入場いただけます。\n※グッズはECサイトでのご注文となるため、展示にお越しになれない方もご購入いただけます。\n\n#heroaca_a #ヒロアカ #VRChat"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1015,
+          "impression_count": 287880,
+          "like_count": 4376,
+          "quote_count": 323,
+          "reply_count": 10,
+          "retweet_count": 1649
+        },
+        "reply_settings": "everyone",
+        "text": "◤┈┈┈┈┈┈┈┈┈┈┈┈┈\nアニメ『僕のヒーローアカデミア』\nバーチャル展示「ヒーローたちの足跡」\n開催決定！ #heroaca_VR\n┈┈┈┈┈┈┈┈┈┈┈┈┈◢\n\n10周年を迎えたアニメ『僕のヒーローアカデミア』のバーチャル展示がVRChatにて開催決定！ https://t.co/3REu5SV9rw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2087061311561843156",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6468,
+          "following_count": 965,
+          "like_count": 17748,
+          "listed_count": 22,
+          "media_count": 1830,
+          "tweet_count": 10093
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-31T23:39:54.000Z",
+        "description": "バーチャルな世界でフレンドとの出会いや冒険を楽しもう！VRChat公式日本語アカウント！\nメイン(英語):@VRChat サーバー状況情報:@VRChat_Status\nヘルプ&サポート:https://t.co/PDwiWSUSMj",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 53,
+                "username": "VRChat"
+              },
+              {
+                "end": 84,
+                "start": 70,
+                "username": "VRChat_Status"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "help.vrchat.com",
+                "end": 117,
+                "expanded_url": "http://help.vrchat.com",
+                "start": 94,
+                "url": "https://t.co/PDwiWSUSMj"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hello.vrchat.com/jp/welcome",
+                "end": 23,
+                "expanded_url": "https://hello.vrchat.com/jp/welcome",
+                "start": 0,
+                "url": "https://t.co/34wkzI0V9l"
+              }
+            ]
+          }
+        },
+        "id": "1620567365569384451",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2086776825246867762",
+        "name": "VRChat 日本語公式",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1620567365569384451/1781362368",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043685709119418368/T4Yf3YJT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59049,
+          "following_count": 4,
+          "like_count": 812,
+          "listed_count": 292,
+          "media_count": 89,
+          "tweet_count": 591
+        },
+        "url": "https://t.co/34wkzI0V9l",
+        "username": "VRChat_JP",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
