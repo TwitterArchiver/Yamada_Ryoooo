@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "conversation_id": "2092165287907082695",
+    "created_at": "2026-08-25T13:49:49.000Z",
+    "display_text_range": [
+      22,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-25T14:49:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2092248083002487258"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "918479358",
+          "start": 0,
+          "username": "wxjback"
+        },
+        {
+          "end": 21,
+          "id": "1679698342283186177",
+          "start": 9,
+          "username": "MinLiBuilds"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2092248083002487258",
+    "in_reply_to_user_id": "918479358",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2092215654036492443",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wxjback @MinLiBuilds 朋友刚收了一台64+1t的m1max，6000多😆"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "conversation_id": "2092165287907082695",
+        "created_at": "2026-08-25T13:49:49.000Z",
+        "display_text_range": [
+          22,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-25T14:49:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2092248083002487258"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "918479358",
+              "start": 0,
+              "username": "wxjback"
+            },
+            {
+              "end": 21,
+              "id": "1679698342283186177",
+              "start": 9,
+              "username": "MinLiBuilds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2092248083002487258",
+        "in_reply_to_user_id": "918479358",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2092215654036492443",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wxjback @MinLiBuilds 朋友刚收了一台64+1t的m1max，6000多😆"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "918479358",
+        "conversation_id": "2092165287907082695",
+        "created_at": "2026-08-25T11:40:58.000Z",
+        "display_text_range": [
+          13,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-25T12:40:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2092215654036492443"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1679698342283186177",
+              "start": 0,
+              "username": "MinLiBuilds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2092215654036492443",
+        "in_reply_to_user_id": "1679698342283186177",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 149,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2092195504134439145",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MinLiBuilds m1max 64G 无头在 8K上下至少"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2092248083002487258",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6759,
+          "following_count": 963,
+          "like_count": 17672,
+          "listed_count": 26,
+          "media_count": 1836,
+          "tweet_count": 10135
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-11-01T07:53:16.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "wxjback.com",
+                "end": 23,
+                "expanded_url": "http://wxjback.com",
+                "start": 0,
+                "url": "https://t.co/MiC8kaqacx"
+              }
+            ]
+          }
+        },
+        "id": "918479358",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2092243049904767209",
+        "name": "Conan Wong",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/681220284133707776/l_Y6V3on_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 52,
+          "like_count": 2,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 7
+        },
+        "url": "https://t.co/MiC8kaqacx",
+        "username": "wxjback",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-14T03:45:01.000Z",
+        "description": "AI Builder 超级个体。实践哥MinLi不做概念党，只聊 AI 实战。分享Claude，Codex，Grok，Gemini各种一手折腾心得。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "minlibuilds.com",
+                "end": 23,
+                "expanded_url": "http://minlibuilds.com",
+                "start": 0,
+                "url": "https://t.co/lDX6Lpg0kc"
+              }
+            ]
+          }
+        },
+        "id": "1679698342283186177",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2092247245311852644",
+        "name": "实践哥MinLi",
+        "pinned_tweet_id": "2089338660386992295",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1679698342283186177/1768665838",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011629211698577408/MWbkzwTo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15594,
+          "following_count": 1957,
+          "like_count": 11357,
+          "listed_count": 124,
+          "media_count": 422,
+          "tweet_count": 8077
+        },
+        "url": "https://t.co/lDX6Lpg0kc",
+        "username": "MinLiBuilds",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

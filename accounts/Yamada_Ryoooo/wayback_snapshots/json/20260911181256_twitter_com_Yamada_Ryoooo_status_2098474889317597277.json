@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "conversation_id": "2098474889317597277",
+    "created_at": "2026-09-11T18:12:56.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-11T19:12:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2098474889317597277"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zcode_ai/statu…",
+          "end": 62,
+          "expanded_url": "https://twitter.com/zcode_ai/status/2098396306750517317",
+          "start": 39,
+          "url": "https://t.co/eQFTQPnraM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2098474889317597277",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098396306750517317",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "Zcode每周末送300mtoken的5.3flash，z圣伟大，无需多言！ https://t.co/eQFTQPnraM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2098394358735351808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HR7-jS8asAAFwVi.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "conversation_id": "2098474889317597277",
+        "created_at": "2026-09-11T18:12:56.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-11T19:12:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098474889317597277"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zcode_ai/statu…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/zcode_ai/status/2098396306750517317",
+              "start": 39,
+              "url": "https://t.co/eQFTQPnraM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098474889317597277",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098396306750517317",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Zcode每周末送300mtoken的5.3flash，z圣伟大，无需多言！ https://t.co/eQFTQPnraM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2098394358735351808"
+          ]
+        },
+        "author_id": "1991449975298162688",
+        "conversation_id": "2098396306750517317",
+        "created_at": "2026-09-11T13:00:40.000Z",
+        "display_text_range": [
+          0,
+          272
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-11T14:00:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098396306750517317"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "ZCode 将 GLM-5.3 与领先的 AI 编程 Agent 和你的现有工具链结合，帮助你顺畅完成规划、编码、评审与上线。",
+              "display_url": "zcode.z.ai",
+              "end": 272,
+              "expanded_url": "https://zcode.z.ai",
+              "images": [
+                {
+                  "height": 675,
+                  "url": "https://pbs.twimg.com/news_img/2097723439364931591/h08fAppG?format=png&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2097723439364931591/h08fAppG?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 249,
+              "status": 200,
+              "title": "ZCode | GLM-5.3 官方 Harness",
+              "unwound_url": "https://zcode.z.ai/cn",
+              "url": "https://t.co/SIbFFU6iIN"
+            },
+            {
+              "display_url": "pic.x.com/nsfg7NtxQx",
+              "end": 296,
+              "expanded_url": "https://x.com/zcode_ai/status/2098396306750517317/photo/1",
+              "media_key": "3_2098394358735351808",
+              "start": 273,
+              "url": "https://t.co/nsfg7NtxQx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098396306750517317",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2098394358735351808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 87,
+          "impression_count": 28415,
+          "like_count": 354,
+          "quote_count": 21,
+          "reply_count": 105,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "WEEKEND BUILD V is arriving 🥚✨\n300M tokens per person, free.Bring your next idea to life.\nSep 11, 8 AM – Sep 13, 6 PM PDT.\nTokens activate when the event starts.\nUpdate ZCode to the latest version, then tap the bottom-left event card when it opens.\nhttps://t.co/SIbFFU6iIN https://t.co/nsfg7NtxQx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2098474889317597277",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6745,
+          "following_count": 969,
+          "like_count": 17653,
+          "listed_count": 25,
+          "media_count": 1839,
+          "tweet_count": 10180
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-20T10:14:23.000Z",
+        "description": "🎉 The Z Code community is here! We've created a Discord server for all ZCode users — https://t.co/oK1pV02Prf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "discord.gg/EpH5XkTyhu",
+                "end": 108,
+                "expanded_url": "https://discord.gg/EpH5XkTyhu",
+                "start": 85,
+                "url": "https://t.co/oK1pV02Prf"
+              }
+            ]
+          }
+        },
+        "id": "1991449975298162688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2098421532762550494",
+        "name": "ZCode",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991449975298162688/1782472151",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066234804325289984/oEcGryOS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14533,
+          "following_count": 4,
+          "like_count": 39,
+          "listed_count": 67,
+          "media_count": 22,
+          "tweet_count": 306
+        },
+        "url": "",
+        "username": "zcode_ai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
