@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "conversation_id": "2103365507529474292",
+    "created_at": "2026-09-26T05:42:22.000Z",
+    "display_text_range": [
+      13,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T06:42:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103721822575603957"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1988444203224076288",
+          "start": 0,
+          "username": "leaf_sanren"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103721822575603957",
+    "in_reply_to_user_id": "1988444203224076288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103365507529474292",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@leaf_sanren 我刚用spark注册了两个号呢，还能用的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 654,
+        "media_key": "3_2103365499262480385",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTCnxwhaMAEGnzW.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "conversation_id": "2103365507529474292",
+        "created_at": "2026-09-26T05:42:22.000Z",
+        "display_text_range": [
+          13,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T06:42:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103721822575603957"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1988444203224076288",
+              "start": 0,
+              "username": "leaf_sanren"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103721822575603957",
+        "in_reply_to_user_id": "1988444203224076288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103365507529474292",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@leaf_sanren 我刚用spark注册了两个号呢，还能用的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103365499262480385"
+          ]
+        },
+        "author_id": "1988444203224076288",
+        "conversation_id": "2103365507529474292",
+        "created_at": "2026-09-25T06:06:30.000Z",
+        "display_text_range": [
+          0,
+          181
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T07:06:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103365507529474292"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "We enable LLMs to use the browser and browse the web",
+              "display_url": "cloud.browser-use.com/browser",
+              "end": 122,
+              "expanded_url": "https://cloud.browser-use.com/browser",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2102702917761576960/LAXlp6mC?format=png&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2102702917761576960/LAXlp6mC?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 99,
+              "status": 200,
+              "title": "Browser Use Cloud",
+              "unwound_url": "https://cloud.browser-use.com/browser",
+              "url": "https://t.co/Z6UV9WJxCR"
+            },
+            {
+              "display_url": "pic.x.com/BnEQeSgFCv",
+              "end": 205,
+              "expanded_url": "https://x.com/leaf_sanren/status/2103365507529474292/photo/1",
+              "media_key": "3_2103365499262480385",
+              "start": 182,
+              "url": "https://t.co/BnEQeSgFCv"
+            },
+            {
+              "display_url": "x.com/0xlangeai/stat…",
+              "end": 229,
+              "expanded_url": "https://twitter.com/0xlangeai/status/2103139979505631534",
+              "start": 206,
+              "url": "https://t.co/oJuGslTkOn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103365507529474292",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103365499262480385"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "cloud.browser-use.com/browser",
+                "end": 122,
+                "expanded_url": "https://cloud.browser-use.com/browser",
+                "start": 99,
+                "url": "https://t.co/aJkziR7Wt4"
+              }
+            ]
+          },
+          "text": "啊啊啊啊🎉🎉！终于注册上Muse啦！来个邀请码？！！\n\n这是我的：A9H0UX\n互惠互利吧！大家！！\n\nGemini Spark已经把网点封了，别想了。。\n就用蓝哥这个browser-use的方式：https://t.co/aJkziR7Wt4\n在里面launch浏览器，然后输入Muse的网址注册。\n\n我用163邮箱都能注册成功。\n国内VISA卡通过年龄验证。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 56,
+          "impression_count": 23377,
+          "like_count": 53,
+          "quote_count": 1,
+          "reply_count": 407,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103139979505631534",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "啊啊啊啊🎉🎉！终于注册上Muse啦！来个邀请码？！！\n\n这是我的：A9H0UX\n互惠互利吧！大家！！\n\nGemini Spark已经把网点封了，别想了。。\n就用蓝哥这个browser-use的方式：https://t.co/Z6UV9WJxCR\n在里面launch浏览器，然后输入Muse的网址注册。\n\n我用163邮箱都能注册成功。\n国内VISA卡通过年龄验证。 https://t.co/BnEQeSgFCv https://t.co/oJuGslTkOn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2103721822575603957",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6739,
+          "following_count": 971,
+          "like_count": 17573,
+          "listed_count": 25,
+          "media_count": 1840,
+          "tweet_count": 10201
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T03:10:35.000Z",
+        "description": "🌱 哲学 - 数据分析 - 独立开发\n\n⌨️ 20个GitHub开发小项目，目前进度5/20（YeJe-cpu）👇\n→ talk-to-fengge  (demo在dy百万播放)\n→ v-local-chat (新版微可抽群聊日报)\n旧作不提\n\nINTP，爱自由。但人若无名，专心练剑。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "uncleleaf.cc",
+                "end": 23,
+                "expanded_url": "https://www.uncleleaf.cc/",
+                "start": 0,
+                "url": "https://t.co/4ozUynXyLw"
+              }
+            ]
+          }
+        },
+        "id": "1988444203224076288",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103720529500987676",
+        "name": "Leaf Yeah!",
+        "pinned_tweet_id": "2101305166721098179",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988444203224076288/1775463341",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075612818485792768/zgT9vETH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2938,
+          "following_count": 157,
+          "like_count": 283,
+          "listed_count": 16,
+          "media_count": 494,
+          "tweet_count": 3897
+        },
+        "url": "https://t.co/4ozUynXyLw",
+        "username": "leaf_sanren",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

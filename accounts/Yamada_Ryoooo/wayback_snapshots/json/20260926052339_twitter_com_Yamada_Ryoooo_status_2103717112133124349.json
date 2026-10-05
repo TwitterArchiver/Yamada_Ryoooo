@@ -1,0 +1,500 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "conversation_id": "2103583468521230606",
+    "created_at": "2026-09-26T05:23:39.000Z",
+    "display_text_range": [
+      9,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T06:23:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103717112133124349"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2097703099993292800",
+          "start": 0,
+          "username": "AI_DVD6"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Try Muse, your personal AI agent that gets things done. Give Muse a goal or an everyday task and it handles the rest, from finances and health to shopping and the people you care about.",
+          "display_url": "muse.ai/join",
+          "end": 43,
+          "expanded_url": "https://muse.ai/join",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2102477444741525504/_6rxfgAo?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2102477444741525504/_6rxfgAo?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 20,
+          "status": 200,
+          "title": "Muse — Your Personal AI Agent",
+          "unwound_url": "https://muse.ai/join",
+          "url": "https://t.co/QkXhBinzQH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103717112133124349",
+    "in_reply_to_user_id": "2097703099993292800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103583468521230606",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AI_DVD6 邀请码：K0T5X3\nhttps://t.co/QkXhBinzQH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 698,
+        "media_key": "3_2103581282303123456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTFsB-_WoAAFAmQ.png",
+        "width": 768
+      },
+      {
+        "height": 418,
+        "media_key": "3_2103581472976179200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTFsNFTWkAAymSZ.png",
+        "width": 628
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "conversation_id": "2103583468521230606",
+        "created_at": "2026-09-26T05:23:39.000Z",
+        "display_text_range": [
+          9,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T06:23:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103717112133124349"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2097703099993292800",
+              "start": 0,
+              "username": "AI_DVD6"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Try Muse, your personal AI agent that gets things done. Give Muse a goal or an everyday task and it handles the rest, from finances and health to shopping and the people you care about.",
+              "display_url": "muse.ai/join",
+              "end": 43,
+              "expanded_url": "https://muse.ai/join",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2102477444741525504/_6rxfgAo?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2102477444741525504/_6rxfgAo?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 20,
+              "status": 200,
+              "title": "Muse — Your Personal AI Agent",
+              "unwound_url": "https://muse.ai/join",
+              "url": "https://t.co/QkXhBinzQH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103717112133124349",
+        "in_reply_to_user_id": "2097703099993292800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103583468521230606",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AI_DVD6 邀请码：K0T5X3\nhttps://t.co/QkXhBinzQH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103581282303123456",
+            "3_2103581472976179200"
+          ]
+        },
+        "author_id": "2097703099993292800",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10044903039",
+              "name": "Apple - iOS"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2103583468521230606",
+        "created_at": "2026-09-25T20:32:36.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T21:32:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103583468521230606"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Try Muse, your personal AI agent that gets things done. Give Muse a goal or an everyday task and it handles the rest, from finances and health to shopping and the people you care about.",
+              "display_url": "muse.ai",
+              "end": 121,
+              "expanded_url": "https://muse.ai/",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2102523255987036160/Dk0WkIVJ?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2102523255987036160/Dk0WkIVJ?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 98,
+              "status": 200,
+              "title": "Muse — Your Personal AI Agent",
+              "unwound_url": "https://muse.ai/",
+              "url": "https://t.co/9caxJhvHqT"
+            },
+            {
+              "display_url": "pic.x.com/EyqfccMtei",
+              "end": 182,
+              "expanded_url": "https://x.com/AI_DVD6/status/2103583468521230606/photo/1",
+              "media_key": "3_2103581282303123456",
+              "start": 159,
+              "url": "https://t.co/EyqfccMtei"
+            },
+            {
+              "display_url": "pic.x.com/EyqfccMtei",
+              "end": 182,
+              "expanded_url": "https://x.com/AI_DVD6/status/2103583468521230606/photo/1",
+              "media_key": "3_2103581472976179200",
+              "start": 159,
+              "url": "https://t.co/EyqfccMtei"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103583468521230606",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103581282303123456"
+          },
+          {
+            "media_key": "3_2103581472976179200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 190,
+                "start": 185,
+                "tag": "meta"
+              },
+              {
+                "end": 196,
+                "start": 191,
+                "tag": "muse"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "muse.ai",
+                "end": 121,
+                "expanded_url": "https://muse.ai/",
+                "start": 98,
+                "url": "https://t.co/fspRHMkoMz"
+              }
+            ]
+          },
+          "text": "薅「Muse」羊毛： 300 亿 token，趁窗口期赶紧薅！\n\n来不及解释了——\n\n1️⃣ 已经用上 Muse 的同学，请把你的“邀请码”留评论区！\n\n2️⃣ 还没有注册的同学，直接去这里注册：https://t.co/fspRHMkoMz\n\n注：官方公告首发面向美国加拿大等少数地区，支持 iOS、Android 和网页端。你的账号当前能否使用，以注册页面为准。\n\n#meta #muse"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 41,
+          "impression_count": 20287,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 628,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "薅「Muse」羊毛： 300 亿 token，趁窗口期赶紧薅！\n\n来不及解释了——\n\n1️⃣ 已经用上 Muse 的同学，请把你的“邀请码”留评论区！\n\n2️⃣ 还没有注册的同学，直接去这里注册：https://t.co/9caxJhvHqT\n\n注：官方公告首发面向美国加拿大等少数地区，支持 iOS、Android https://t.co/EyqfccMtei"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2103717112133124349",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6739,
+          "following_count": 971,
+          "like_count": 17573,
+          "listed_count": 25,
+          "media_count": 1840,
+          "tweet_count": 10197
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-09T15:19:06.000Z",
+        "description": "我负责折腾 AI，你负责抄作业。\nChatGPT｜Agent｜Codex｜AI Tools\n只分享自己实际跑过的方法。\n\n创过业、赚过钱、吃过蜜、挨过打。\n现专注「一人公司」，研究一个普通人如何靠 AI 赚钱养家。",
+        "id": "2097703099993292800",
+        "is_identity_verified": false,
+        "location": "高高的井底",
+        "most_recent_tweet_id": "2103702395452580214",
+        "name": "大卫｜AI DVD",
+        "pinned_tweet_id": "2103700826162102562",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2097703099993292800/1790341144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097706889312075776/nlz608FQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2277,
+          "following_count": 61,
+          "like_count": 140,
+          "listed_count": 13,
+          "media_count": 65,
+          "tweet_count": 296
+        },
+        "url": "",
+        "username": "AI_DVD6",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

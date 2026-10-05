@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "WhatsApp Messenger, or simply WhatsApp, is an internationally available American freeware, cross-platform centralized instant messaging and voice-over-IP service owned by Meta Platforms.",
+          "id": "1502374025170882561",
+          "name": "WhatsApp"
+        }
+      }
+    ],
+    "conversation_id": "2101519753827516550",
+    "created_at": "2026-09-20T03:52:08.000Z",
+    "display_text_range": [
+      0,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-20T04:52:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2101519753827516550"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "Explore USIMS's eSIM solutions for seamless global connectivity. Enjoy hassle-free internet across 120+ countries with easy activation and no roaming fees.",
+          "display_url": "referral.usims.com/ROBq/a2ct9z6v",
+          "end": 126,
+          "expanded_url": "https://referral.usims.com/ROBq/a2ct9z6v",
+          "images": [
+            {
+              "height": 628,
+              "url": "https://pbs.twimg.com/news_img/2101181201713442816/ZmXvpzMd?format=png&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2101181201713442816/ZmXvpzMd?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 103,
+          "status": 200,
+          "title": "USIMS | Travel eSIM | Download Now",
+          "unwound_url": "https://usims.com/",
+          "url": "https://t.co/zhYDtJyFmf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2101519753827516550",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "免费永久esim！\n实测法国原生家宽，可以直接在中国漫游\n注册如果是中国和香港手机号需要用whatsapp接码，手机需要支持原生esim才能登录，登录以后可以给qrcode\n\n用aff可以获得3刀的奖励\n\nhttps://t.co/zhYDtJyFmf"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "WhatsApp Messenger, or simply WhatsApp, is an internationally available American freeware, cross-platform centralized instant messaging and voice-over-IP service owned by Meta Platforms.",
+              "id": "1502374025170882561",
+              "name": "WhatsApp"
+            }
+          }
+        ],
+        "conversation_id": "2101519753827516550",
+        "created_at": "2026-09-20T03:52:08.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T04:52:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101519753827516550"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Explore USIMS's eSIM solutions for seamless global connectivity. Enjoy hassle-free internet across 120+ countries with easy activation and no roaming fees.",
+              "display_url": "referral.usims.com/ROBq/a2ct9z6v",
+              "end": 126,
+              "expanded_url": "https://referral.usims.com/ROBq/a2ct9z6v",
+              "images": [
+                {
+                  "height": 628,
+                  "url": "https://pbs.twimg.com/news_img/2101181201713442816/ZmXvpzMd?format=png&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2101181201713442816/ZmXvpzMd?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 103,
+              "status": 200,
+              "title": "USIMS | Travel eSIM | Download Now",
+              "unwound_url": "https://usims.com/",
+              "url": "https://t.co/zhYDtJyFmf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101519753827516550",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "免费永久esim！\n实测法国原生家宽，可以直接在中国漫游\n注册如果是中国和香港手机号需要用whatsapp接码，手机需要支持原生esim才能登录，登录以后可以给qrcode\n\n用aff可以获得3刀的奖励\n\nhttps://t.co/zhYDtJyFmf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2101519753827516550",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6743,
+          "following_count": 971,
+          "like_count": 17659,
+          "listed_count": 25,
+          "media_count": 1839,
+          "tweet_count": 10189
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

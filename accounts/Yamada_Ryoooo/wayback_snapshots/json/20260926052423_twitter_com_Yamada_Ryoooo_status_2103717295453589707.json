@@ -1,0 +1,450 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "conversation_id": "2103698548814668217",
+    "created_at": "2026-09-26T05:24:23.000Z",
+    "display_text_range": [
+      8,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T06:24:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103717295453589707"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1877440800",
+          "start": 0,
+          "username": "li9292"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Try Muse, your personal AI agent that gets things done. Give Muse a goal or an everyday task and it handles the rest, from finances and health to shopping and the people you care about.",
+          "display_url": "muse.ai/join",
+          "end": 42,
+          "expanded_url": "https://muse.ai/join",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2102477444741525504/_6rxfgAo?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2102477444741525504/_6rxfgAo?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 19,
+          "status": 200,
+          "title": "Muse — Your Personal AI Agent",
+          "unwound_url": "https://muse.ai/join",
+          "url": "https://t.co/QkXhBinzQH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103717295453589707",
+    "in_reply_to_user_id": "1877440800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103698548814668217",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@li9292 邀请码：K0T5X3\nhttps://t.co/QkXhBinzQH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2103698529105412096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTHWqpXXAAAnBLv.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "conversation_id": "2103698548814668217",
+        "created_at": "2026-09-26T05:24:23.000Z",
+        "display_text_range": [
+          8,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T06:24:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103717295453589707"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1877440800",
+              "start": 0,
+              "username": "li9292"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Try Muse, your personal AI agent that gets things done. Give Muse a goal or an everyday task and it handles the rest, from finances and health to shopping and the people you care about.",
+              "display_url": "muse.ai/join",
+              "end": 42,
+              "expanded_url": "https://muse.ai/join",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2102477444741525504/_6rxfgAo?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2102477444741525504/_6rxfgAo?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 19,
+              "status": 200,
+              "title": "Muse — Your Personal AI Agent",
+              "unwound_url": "https://muse.ai/join",
+              "url": "https://t.co/QkXhBinzQH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103717295453589707",
+        "in_reply_to_user_id": "1877440800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103698548814668217",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@li9292 邀请码：K0T5X3\nhttps://t.co/QkXhBinzQH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103698529105412096"
+          ]
+        },
+        "author_id": "1877440800",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029202045",
+              "name": "Facebook"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1453808088054525953",
+              "name": "Meta"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "WhatsApp Messenger, or simply WhatsApp, is an internationally available American freeware, cross-platform centralized instant messaging and voice-over-IP service owned by Meta Platforms.",
+              "id": "1502374025170882561",
+              "name": "WhatsApp"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029202045",
+              "name": "Facebook"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1453808088054525953",
+              "name": "Meta"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2103698548814668217",
+        "created_at": "2026-09-26T04:09:53.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T05:09:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103698548814668217"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PYHwbZXLJo",
+              "end": 61,
+              "expanded_url": "https://x.com/li9292/status/2103698548814668217/photo/1",
+              "media_key": "3_2103698529105412096",
+              "start": 38,
+              "url": "https://t.co/PYHwbZXLJo"
+            },
+            {
+              "display_url": "x.com/li9292/status/…",
+              "end": 85,
+              "expanded_url": "https://twitter.com/li9292/status/2103367907992354855",
+              "start": 62,
+              "url": "https://t.co/Pl28DiYh5f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103698548814668217",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103698529105412096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 3311,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 145,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103367907992354855",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "感谢我的家人们！\n我的300亿token已经到手！\n评论区还有更多邀请码👇 https://t.co/PYHwbZXLJo https://t.co/Pl28DiYh5f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2103717295453589707",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6739,
+          "following_count": 971,
+          "like_count": 17573,
+          "listed_count": 25,
+          "media_count": 1840,
+          "tweet_count": 10199
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2030792985101926401/ia9mNmWL_bigger.png",
+          "description": "EverMind",
+          "url": "https://twitter.com/evermind",
+          "user_id": [
+            "1988455688323166215"
+          ]
+        },
+        "created_at": "2013-09-18T00:52:13.000Z",
+        "description": "🤓AI-naive builder 🤖Agentic coder \n💻Learning AI in public📈@evermind Growth \n @lijiuer9888 微信同号 Opinions are my own \n📮toyofbob@hotmail.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 57,
+                "username": "evermind"
+              },
+              {
+                "end": 88,
+                "start": 76,
+                "username": "lijiuer9888"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "evermind.ai",
+                "end": 23,
+                "expanded_url": "https://evermind.ai/",
+                "start": 0,
+                "url": "https://t.co/9lRYy7O4h7"
+              }
+            ]
+          }
+        },
+        "id": "1877440800",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103707496984563908",
+        "name": "李韭二",
+        "pinned_tweet_id": "2103433702164357606",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1877440800/1783960244",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1958447835365707776/pezBwxG9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17175,
+          "following_count": 1607,
+          "like_count": 25528,
+          "listed_count": 119,
+          "media_count": 723,
+          "tweet_count": 10861
+        },
+        "url": "https://t.co/9lRYy7O4h7",
+        "username": "li9292",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

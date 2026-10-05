@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768487038645678080",
+    "conversation_id": "2098781606727348627",
+    "created_at": "2026-09-12T23:08:03.000Z",
+    "display_text_range": [
+      9,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-13T00:08:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2098911547338977578"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "89880888",
+          "start": 0,
+          "username": "Map1en_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2098911547338977578",
+    "in_reply_to_user_id": "89880888",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098781606727348627",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Map1en_ 感觉是有可能自己的密码是通用密码或者有关于自己的隐私信息比如名字之类的，所以宁愿直接用token也不想输入自己的密码？🥲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768487038645678080",
+        "conversation_id": "2098781606727348627",
+        "created_at": "2026-09-12T23:08:03.000Z",
+        "display_text_range": [
+          9,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T00:08:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2098911547338977578"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "89880888",
+              "start": 0,
+              "username": "Map1en_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098911547338977578",
+        "in_reply_to_user_id": "89880888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098781606727348627",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Map1en_ 感觉是有可能自己的密码是通用密码或者有关于自己的隐私信息比如名字之类的，所以宁愿直接用token也不想输入自己的密码？🥲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "89880888",
+        "conversation_id": "2098781606727348627",
+        "created_at": "2026-09-12T14:31:43.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T15:31:06.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098781451865174302",
+          "2098781606727348627"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "What would you like to see? I would like an optional login method that allows users to provide an existing VRChat authentication token/cookie instead of entering their VRChat username and password ...",
+              "display_url": "github.com/Map1en/VRCX-0/…",
+              "end": 39,
+              "expanded_url": "https://github.com/Map1en/VRCX-0/issues/449",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2098781455753297920/b4pOnSqA?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2098781455753297920/b4pOnSqA?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 16,
+              "status": 200,
+              "title": "Allow login using an existing VRChat authentication token/cookie · Issue #449 · Map1en/VRCX-0",
+              "unwound_url": "https://github.com/Map1en/VRCX-0/issues/449",
+              "url": "https://t.co/KPewksvMuq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098781606727348627",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 743,
+          "like_count": 7,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有些日本人真滑稽。没有脑子。\n\nhttps://t.co/KPewksvMuq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-15T03:59:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Nishi-Tokyo-shi, Tōkyō, Japan",
+              "geo": {
+                "coordinates": [
+                  139.5383,
+                  35.72526
+                ],
+                "type": "Point"
+              },
+              "locality": "Nishi-Tokyo-shi",
+              "region": "Tōkyō"
+            }
+          ]
+        },
+        "description": " ｜中度抑郁-重度焦虑｜INFP\n里推@YamadaRyoooooo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 20,
+                "username": "YamadaRyoooooo"
+              }
+            ]
+          }
+        },
+        "id": "1768487038645678080",
+        "is_identity_verified": false,
+        "location": "東京 世田谷区 下北沢",
+        "most_recent_tweet_id": "2098911547338977578",
+        "name": "山田リョウ⛩️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768487038645678080/1723534847",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027658918839914498/2HURmpiu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6749,
+          "following_count": 971,
+          "like_count": 17654,
+          "listed_count": 25,
+          "media_count": 1839,
+          "tweet_count": 10185
+        },
+        "url": "",
+        "username": "Yamada_Ryoooo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-11-14T05:45:28.000Z",
+        "description": "这是一本日记 中国語95% 计算机软件爱好者 真冬ちゃん大好き Sleeping in VRChat Former VRCX maintainer 妹@fuzz_alin 不欢迎点赞很多的人",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 85,
+                "start": 75,
+                "username": "fuzz_alin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "vrcx-0.dev",
+                "end": 23,
+                "expanded_url": "https://vrcx-0.dev/",
+                "start": 0,
+                "url": "https://t.co/PeZp5M5Jdm"
+              }
+            ]
+          }
+        },
+        "id": "89880888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2098829290251190402",
+        "name": "pa@まふゆ",
+        "pinned_tweet_id": "2072927510321668582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/89880888/1779608687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041818852452134918/SUZS1J4r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 718,
+          "following_count": 1271,
+          "like_count": 10342,
+          "listed_count": 16,
+          "media_count": 4190,
+          "tweet_count": 85388
+        },
+        "url": "https://t.co/PeZp5M5Jdm",
+        "username": "Map1en_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
